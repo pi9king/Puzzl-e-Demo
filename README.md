@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pi9king/Puzzl-e-Demo/releases/download/v0.2.0-demo/PuzzleDemo-Win64.zip"><img src="https://img.shields.io/badge/Windows%20%EB%8D%B0%EB%AA%A8%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-v0.2.0%20%C2%B7%20378MB-8b5a2b?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 데모 다운로드"></a>
+  <a href="https://github.com/pi9king/Puzzl-e-Demo/releases/download/v0.3.0-demo/PuzzleDemo-Win64.zip"><img src="https://img.shields.io/badge/Windows%20%EB%8D%B0%EB%AA%A8%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-v0.3.0%20%C2%B7%20379MB-8b5a2b?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 데모 다운로드"></a>
 </p>
 
 ## 게임 소개
@@ -65,6 +65,7 @@
 2. 압축을 풀고 `PuzzleDemo.exe`를 실행합니다.
 
 - Windows 64비트
+- 언어: English / 한국어 (SETTINGS에서 변경)
 - 서명되지 않은 실행 파일이라 Windows SmartScreen 경고가 뜰 수 있습니다. "추가 정보 → 실행"을 누르면 실행됩니다.
 
 ## 데모 범위
